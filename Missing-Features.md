@@ -12,4 +12,7 @@ An incomplete list of missing features compared to Jackett:
 - No support for login/selectors
 - No support for login/selectorinputs
 - No support for login/getselectorinputs
+- No support for search/paths
+- No support for search/keywordsfilters
+- No support for search/error
 - No support for non-direct downloads (`download` block)

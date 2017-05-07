@@ -15,4 +15,5 @@ An incomplete list of missing features compared to Jackett:
 - No support for search/paths
 - No support for search/keywordsfilters
 - No support for search/error
+- No support for search/filters (andmatch filter)
 - No support for non-direct downloads (`download` block)
